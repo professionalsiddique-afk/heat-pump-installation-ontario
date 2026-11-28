@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://heat-pump-installation-ontario.pages.dev/sitemap.xml
